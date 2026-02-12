@@ -1,0 +1,8 @@
+{
+  "name": "Valentine's Heartbeat",
+  "description": "A premium romantic proposal web app with elegant animations, glassmorphism, and interactive heart effects.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
