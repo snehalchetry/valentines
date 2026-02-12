@@ -33,7 +33,7 @@ A premium, interactive romantic proposal web application designed with a high-en
 
 1. **Clone or Download:**
    Organize your files in a folder (e.g., `valentines-app/`). Ensure your structure matches:
-   ```text
+```text
 │   .env.local
 │   .gitignore
 │   index.html
@@ -59,13 +59,13 @@ A premium, interactive romantic proposal web application designed with a high-en
             VideoSection.tsx
    ```
 
-2. **Launch via Vite:**
+3. **Launch via Vite:**
    Navigate to the project root in your terminal and run:
    ```bash
    npx vite
    ```
 
-3. **Open in Browser:**
+4. **Open in Browser:**
    Visit the local URL provided by Vite (usually `http://localhost:5173`).
 
 ## 🎨 Customization
